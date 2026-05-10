@@ -3,5 +3,5 @@
 :HL["/V-SAFE-WORLD-MAIN/_next/static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/V-SAFE-WORLD-MAIN/_next/static/chunks/0.d~mv7oz1iha.css","style"]
 :HL["/V-SAFE-WORLD-MAIN/_next/static/media/logo.0jlis0e~0ni.5.png","image"]
-:HL["/V-SAFE-WORLD-PROJECT/images/services/fire-safety.jpg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"services","param":null,"prefetchHints":0,"slots":{"children":{"name":"fire-safety","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"wqFr8o3T99cjUACUSSWsJ"}
+:HL["/V-SAFE-WORLD-MAIN/images/services/fire-safety.jpg","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"services","param":null,"prefetchHints":0,"slots":{"children":{"name":"fire-safety","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"q_aHVWJbFLKvu6CpPdIiH"}

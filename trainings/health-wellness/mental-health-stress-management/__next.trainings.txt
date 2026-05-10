@@ -2,4 +2,4 @@
 2:I[39756,["/V-SAFE-WORLD-MAIN/_next/static/chunks/06ht72p8cbpkd.js","/V-SAFE-WORLD-MAIN/_next/static/chunks/0zwnqu5t8pe3n.js","/V-SAFE-WORLD-MAIN/_next/static/chunks/0d3shmwh5_nmn.js"],"default"]
 3:I[37457,["/V-SAFE-WORLD-MAIN/_next/static/chunks/06ht72p8cbpkd.js","/V-SAFE-WORLD-MAIN/_next/static/chunks/0zwnqu5t8pe3n.js","/V-SAFE-WORLD-MAIN/_next/static/chunks/0d3shmwh5_nmn.js"],"default"]
 4:[]
-0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"wqFr8o3T99cjUACUSSWsJ"}
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"q_aHVWJbFLKvu6CpPdIiH"}
